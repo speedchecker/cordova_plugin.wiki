@@ -4,4 +4,4 @@ Further information about our SDK:
 
 [API documentation](https://github.com/speedchecker/cordova_plugin/wiki/API-documentation)
 
-[Privacy & Consent](https://github.com/speedchecker/flutter_plugin/wiki/Privacy-&-consent)
+[Privacy & Consent](https://github.com/speedchecker/cordova_plugin/wiki/Privacy-&-consent)
