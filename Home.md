@@ -1,4 +1,4 @@
-Please read the main instructions in [readme file](https://github.com/speedchecker/flutter_plugin)
+Please read the main instructions in [readme file](https://github.com/speedchecker/cordova_plugin)
 
 Further information about our SDK:
 
